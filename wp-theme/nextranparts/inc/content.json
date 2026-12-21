@@ -1,0 +1,259 @@
+{
+    "front": "index",
+    "options": {
+        "header": [],
+        "footer": {
+            "image": {
+                "$img": "images/nextran-foot-logo.png",
+                "alt": "Nextran USA"
+            },
+            "items": [
+                {
+                    "link_url": "#",
+                    "css_class": "fab fa-instagram"
+                },
+                {
+                    "link_url": "#",
+                    "css_class": "fab fa-facebook"
+                }
+            ],
+            "items_2": [
+                {
+                    "link_url": "#",
+                    "css_class": "fab fa-youtube"
+                },
+                {
+                    "link_url": "#",
+                    "css_class": "fab fa-linkedin"
+                }
+            ],
+            "text": "&copy; 2023 NEXTRAN CORPORATION. ALL RIGHTS RESERVED. DESIGN AND DEVELOPMENT BY FRANKEL AGENCY. FORMERLY NEXTRANCORP.COM"
+        }
+    },
+    "pages": {
+        "index": {
+            "title": "Home",
+            "slug": "home",
+            "type": "page",
+            "excerpt": "Monthly savings on batteries, alternators, starters and other truck parts from Nextran Truck Centers.",
+            "hide_header": false,
+            "hide_footer": false,
+            "body": "",
+            "sections": [
+                {
+                    "acf_fc_layout": "slideshow",
+                    "items": [
+                        {
+                            "image": {
+                                "$img": "images/hero.png",
+                                "alt": "New Trucks"
+                            },
+                            "image_2": {
+                                "$img": "images/logo-white.png",
+                                "alt": "Nextran USA"
+                            },
+                            "heading": "For big savings<br />X marks the spot",
+                            "text": "This month, get special pricing on batteries, alternators and starters.",
+                            "text_2": "*Valid until 3/31/23",
+                            "image_3": {
+                                "$img": "images/hero-parts.png",
+                                "alt": ""
+                            }
+                        }
+                    ]
+                },
+                {
+                    "acf_fc_layout": "body",
+                    "background_image": {
+                        "$img": "images/Nextran X.png",
+                        "alt": ""
+                    },
+                    "image": {
+                        "$img": "images/next-graphic-top.png",
+                        "alt": ""
+                    },
+                    "items": [
+                        {
+                            "style": "position: absolute; bottom: 0; right: 0; height:13.8%; width: 25%; overflow: hidden;",
+                            "image": {
+                                "$img": "images/next-graphic.png",
+                                "alt": ""
+                            }
+                        },
+                        {
+                            "style": "position: absolute; bottom: 0; right: 0; height:100%; width: 20%; overflow: hidden;",
+                            "image": {
+                                "$img": "images/dotted-trail.png",
+                                "alt": ""
+                            }
+                        }
+                    ],
+                    "heading": "$89.99",
+                    "image_2": {
+                        "$img": "images/EX-925-2.png",
+                        "alt": ""
+                    },
+                    "heading_2": "EXIDE GROUP 31 BATTERY",
+                    "text": "925CCA 3551-PX31925C702",
+                    "heading_3": "$89.99",
+                    "image_3": {
+                        "$img": "images/EX-650-3.png",
+                        "alt": ""
+                    },
+                    "heading_4": "EXIDE GROUP 31 BATTERY",
+                    "text_2": "650CCa 3551-PX31650C702",
+                    "heading_5": "$89.99",
+                    "image_4": {
+                        "$img": "images/BUL-050-1.png",
+                        "alt": ""
+                    },
+                    "heading_6": "BUL-050-1",
+                    "items_2": [
+                        {
+                            "css_class": "item item4",
+                            "heading": "$89.99",
+                            "image": {
+                                "$img": "images/48971-ALT8612.png",
+                                "alt": ""
+                            },
+                            "heading_2": "RCRE 36SI Alternator",
+                            "text": "<i>(Hinge Mount / Pad Mount)</i><br />1000-ALT8612 / 1000ALT861"
+                        },
+                        {
+                            "css_class": "item item5",
+                            "heading": "$89.99",
+                            "image": {
+                                "$img": "images/DR-8600126.png",
+                                "alt": ""
+                            },
+                            "heading_2": "Delco 36SI Alternator",
+                            "text": "<i>(Hinge Mount / Pad Mount)</i><br />2132-8600126 / 2132-8600127"
+                        }
+                    ],
+                    "items_3": [
+                        {
+                            "css_class": "item item6",
+                            "heading": "$89.99",
+                            "image": {
+                                "$img": "images/DR-8600310.png",
+                                "alt": ""
+                            },
+                            "heading_2": "Delco 24SI Alternator",
+                            "text": "<i>(Hinge Mount / Pad Mount)</i><br />2132-8600310 / 2132-8600889"
+                        },
+                        {
+                            "css_class": "item item7",
+                            "heading": "$89.99",
+                            "image": {
+                                "$img": "images/48971-ALT8719.png",
+                                "alt": ""
+                            },
+                            "heading_2": "RCRE 24SI Alternator",
+                            "text": "<i>(Hinge Mount / Pad Mount)</i><br />1000-ALT8718 / 1000-ALT8719"
+                        }
+                    ],
+                    "heading_7": "$89.99",
+                    "image_5": {
+                        "$img": "images/48971-STA6924.png",
+                        "alt": ""
+                    },
+                    "heading_8": "RCRE 39MT Starter Motor",
+                    "text_3": "<i>New</i><br />1000-STA6924",
+                    "heading_9": "Parts Sales",
+                    "cards": [
+                        {
+                            "image": {
+                                "$img": "images/EX-925-2.png",
+                                "alt": ""
+                            },
+                            "heading": "Exide Group 31 Battery",
+                            "text": "925CCA 3551-PX31925C702",
+                            "link_url": "#",
+                            "data_div": "item1"
+                        },
+                        {
+                            "image": {
+                                "$img": "images/EX-650-3.png",
+                                "alt": ""
+                            },
+                            "heading": "Exide Group 31 Battery",
+                            "text": "650CCa 3551-PX31650C702",
+                            "link_url": "#",
+                            "data_div": "item2"
+                        }
+                    ],
+                    "image_6": {
+                        "$img": "images/BUL-050-1.png",
+                        "alt": ""
+                    },
+                    "heading_10": "BUL-050-1",
+                    "link_url": "#",
+                    "cards_2": [
+                        {
+                            "image": {
+                                "$img": "images/48971-ALT8612.png",
+                                "alt": ""
+                            },
+                            "heading": "RCRE 36SI Alternator",
+                            "text": "<i>(Hinge Mount / Pad Mount)</i><br />1000-ALT8612 / 1000ALT8614",
+                            "link_url": "#",
+                            "data_div": "item4"
+                        },
+                        {
+                            "image": {
+                                "$img": "images/DR-8600126.png",
+                                "alt": ""
+                            },
+                            "heading": "Delco 36SI Alternator",
+                            "text": "<i>(Hinge Mount / Pad Mount)</i><br />2132-8600126 / 2132-8600127",
+                            "link_url": "#",
+                            "data_div": "item5"
+                        }
+                    ],
+                    "cards_3": [
+                        {
+                            "image": {
+                                "$img": "images/DR-8600310.png",
+                                "alt": ""
+                            },
+                            "heading": "Delco 24SI Alternator",
+                            "text": "<i>(Hinge Mount / Pad Mount)</i><br />2132-8600310 / 2132-8600889",
+                            "link_url": "#",
+                            "data_div": "item6"
+                        },
+                        {
+                            "image": {
+                                "$img": "images/48971-ALT8719.png",
+                                "alt": ""
+                            },
+                            "heading": "RCRE 24SI Alternator",
+                            "text": "<i>(Hinge Mount / Pad Mount)</i><br />1000-ALT8718 / 1000-ALT8719",
+                            "link_url": "#",
+                            "data_div": "item7"
+                        }
+                    ],
+                    "image_7": {
+                        "$img": "images/48971-STA6924.png",
+                        "alt": ""
+                    },
+                    "heading_11": "RCRE 39MT Starter Motor",
+                    "text_4": "<i>New</i><br />1000-STA6924",
+                    "link_url_2": "#",
+                    "text_5": "Remember these part sales end 3/31/23, order below so you don’t miss out"
+                },
+                {
+                    "acf_fc_layout": "section_banner",
+                    "background_image": {
+                        "$img": "images/banner.png",
+                        "alt": ""
+                    }
+                },
+                {
+                    "acf_fc_layout": "content",
+                    "heading": "Request Contact",
+                    "text": "<p>Have questions or need help finding the perfect truck for you? Fill out this contact form and your local Nextran Truck Centers representative will reach out to answer your questions</p>"
+                }
+            ]
+        }
+    }
+}
