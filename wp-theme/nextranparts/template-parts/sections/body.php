@@ -5,7 +5,7 @@
 
 defined( 'ABSPATH' ) || exit;
 ?>
-<div class="uk-section uk-section-muted uk-section-large uk-position-relative" style="background-image:url('<?php dd_image( 'background_image' ); ?>'); background-position:center left; background-size:80%; background-repeat:no-repeat;">
+<div class="parts-sales uk-section uk-section-muted uk-section-large uk-position-relative" style="background-image:url('<?php dd_image( 'background_image' ); ?>'); background-position:center left; background-size:80%; background-repeat:no-repeat;">
 	
 	<div style="position: absolute; top: 0; right: -20; height:40%; width: 80%; overflow: hidden;">
 		<?php if ( get_sub_field( 'image' ) ) : ?><img src="<?php dd_image( 'image' ); ?>" class="" style="width:50%;" alt="<?php dd_alt( 'image' ); ?>"><?php endif; ?> 
@@ -20,8 +20,17 @@ defined( 'ABSPATH' ) || exit;
 	$( document ).ready(function() {
 		$('.item-link').click(function(){
 		   var contClass = $(this).data('div');
-		   $('.item').hide().filter('.' + contClass).show();
-		   
+		   var $shown = $('.item').hide().filter('.' + contClass).show();
+
+		   // Bring the chosen part (and its price) into view if it's above the screen,
+		   // e.g. on phones where the part list sits below it.
+		   if ($shown.length) {
+		      var top = $shown.offset().top - 60;
+		      if (top < $(window).scrollTop()) {
+		         window.scrollTo({ top: top, behavior: 'smooth' });
+		      }
+		   }
+
 		   return false;
 		});
 	});

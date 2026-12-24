@@ -177,6 +177,11 @@ a, .uk-link		{ color:var(--primary); }
 		.slideshow .slideshow-box { top:auto; bottom:28px; left:0; right:0; transform:none; width:auto; display:flex; justify-content:center; }
 		.slideshow .slideshow-box img { max-height:230px; width:auto; }
 		.slideshow .slideshow-box:before { width:250px; height:250px; }
+
+		/* Parts sales: same space on both sides so everything is centered */
+		.parts-sales .uk-container-alt { padding:0 20px; }
+		.parts-sales .uk-padding.uk-padding-remove-right { padding-left:0 !important; padding-right:0 !important; }
+		.parts-sales .featured-product-title { left:0; }
 	}
 
 	/* Mobile Landscape Size to Tablet Portrait (devices and browsers) */
